@@ -54,7 +54,7 @@ depicted as a flower.
 </div>
 
 An 8-bit version of the star flower,
-depicted as a flower on a transparent
+depicted as a flower, on a transparent
 background.
 
 <div
