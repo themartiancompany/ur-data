@@ -39,6 +39,20 @@ A landscape logo with left aligned text.
   </a>
 </div>
 
+An 8-bit version of the logo,
+depicted as a flower.
+
+<div
+   align="center">
+  <a
+     href="ur-8bit.jpg">
+  <img
+     src="ur-8bit.jpg"
+     width="500"
+  />
+  </a>
+</div>
+
 ### License
 
 The Ur is developed by Pellegrino Prevete and released under the
