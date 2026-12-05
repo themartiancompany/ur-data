@@ -53,6 +53,21 @@ depicted as a flower.
   </a>
 </div>
 
+An 8-bit version of the logo,
+depicted as a flower on a transparent
+background.
+
+<div
+   align="center">
+  <a
+     href="ur-8bit.png">
+  <img
+     src="ur-8bit.png"
+     width="500"
+  />
+  </a>
+</div>
+
 ### License
 
 The Ur is developed by Pellegrino Prevete and released under the
