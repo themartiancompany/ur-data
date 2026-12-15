@@ -39,7 +39,7 @@
 
 This repository contains
 [Ur](
-  https://github.com/themartiancompany/evmfs)
+  https://ur.humaninstrumentalityproject.org)
 (`ur`) uncensorable and undeletable user repository
 and application store static binary data.
 

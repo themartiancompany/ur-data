@@ -39,7 +39,7 @@ A landscape logo with left aligned text.
   </a>
 </div>
 
-An 8-bit version of the logo,
+An artistic 8-bit version of the star flower,
 depicted as a flower.
 
 <div
@@ -53,8 +53,8 @@ depicted as a flower.
   </a>
 </div>
 
-An 8-bit version of the logo,
-depicted as a flower on a transparent
+An 8-bit version of the star flower,
+depicted as a flower, on a transparent
 background.
 
 <div
