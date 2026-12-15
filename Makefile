@@ -72,7 +72,7 @@ build-html:
 	  "build/variables.rst"; \
 	_HTTP_URL="$(_HTTP_URL)"; \
 	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "true" ]]; then \
-	  _MAN_URL="$(_GHPAGES_HTTP_URL)"; \
+	  _HTTP_URL="$(_GHPAGES_HTTP_URL)"; \
 	fi; \
 	sed \
 	  "s|insert.domain.here|$${_HTTP_URL}|g" \
