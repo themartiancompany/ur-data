@@ -199,17 +199,18 @@ build-gh-pages:
 	make \
 	  build-html
 	git \
-	  init \
-	    "build" \
-	    --initial-branch \
-	      "gh-pages" || \
-	git \
 	  clone \
 	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" \
 	    --branch \
 	      "gh-pages" \
 	    "build" || \
 	true; \
+	git \
+	  init \
+	    "build" \
+	    --initial-branch \
+	      "gh-pages" || \
+	true
 	git \
 	  -C \
 	    "build" \
