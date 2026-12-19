@@ -233,12 +233,12 @@ build-gh-pages:
 	git \
 	  add \
 	    "COPYING" \
-	    *".html"; \
+	    *".html" \
 	    *".ico" \
 	    *".icns" \
 	    *".jpg" \
 	    *".png" \
-	    *".xcf" \
+	    *".xcf"; \
 	git \
  	  commit \
 	    -a \
