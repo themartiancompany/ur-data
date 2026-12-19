@@ -39,6 +39,7 @@ PREFIX ?= /usr/local
 DOC_DIR=$(DESTDIR)$(PREFIX)/share/doc/$(_PROJECT)
 DATA_DIR=$(DESTDIR)$(PREFIX)/share/$(_PROJECT)
 MAN_DIR?=$(DESTDIR)$(PREFIX)/share/man
+BUILD_DIR=build
 
 MD_FILES=\
   $(wildcard \
@@ -65,11 +66,11 @@ build-html:
 
 	mkdir \
 	  -p \
-	  "build"
+	  "$(BUILD_DIR)"
 	sed \
 	  "s/insert.version.here/$(_VERSION)/g" \
 	  "variables.rst" > \
-	  "build/variables.rst"; \
+	  "$(BUILD_DIR)/variables.rst"; \
 	_HTTP_URL="$(_HTTP_URL)"; \
 	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "false" ]]; then \
 	  _HTTP_URL="$(_GHPAGES_HTTP_URL)"; \
@@ -77,7 +78,7 @@ build-html:
 	sed \
 	  "s|insert.domain.here|$${_HTTP_URL}|g" \
 	  -i \
-	  "build/variables.rst"; \
+	  "$(BUILD_DIR)/variables.rst"; \
 	cp \
 	  -r \
 	  "COPYING" \
@@ -90,32 +91,32 @@ build-html:
 	  *".png" \
 	  *".tags" \
 	  *".xcf" \
-	  "build"; \
+	  "$(BUILD_DIR)"; \
 	for _file in *"tags.html"; do \
 	  sed \
 	    "s|insert.domain.here|$${_HTTP_URL}|g" \
 	    -i \
-	    "build/$${_file}"; \
+	    "$(BUILD_DIR)/$${_file}"; \
 	done; \
 	make \
 	  build-html-md-$(HTML_GENERATOR); \
 	make \
 	  build-html-rst-$(HTML_GENERATOR); \
 	cp \
-	  "build/README.html" \
-	  "build/index.html"; \
+	  "$(BUILD_DIR)/README.html" \
+	  "$(BUILD_DIR)/index.html"; \
 	rm \
 	  -vf \
-	  "$${PWD}/build/"*".tags" \
-	  "$${PWD}/build/"*".tags.html" \
-	  "$${PWD}/build/"*".md" \
-	  "$${PWD}/build/"*".rst"
+	  "$(BUILD_DIR)/"*".tags" \
+	  "$(BUILD_DIR)/build/"*".tags.html" \
+	  "$(BUILD_DIR)/build/"*".md" \
+	  "$(BUILD_DIR)/build/"*".rst"
 
 
 build-html-md-docutils:
 
 	cd \
-	  "build"; \
+	  "$(BUILD_DIR)"; \
 	for _file in $(DOCS_MD_FILES); do \
 	  _msg=( \
 	    "Processing $${_file}" \
@@ -138,7 +139,7 @@ build-html-md-docutils:
 build-html-md-pandoc:
 
 	cd \
-	  "build"; \
+	  "$(BUILD_DIR)"; \
 	for _file in $(MD_FILES); do \
 	  _msg=( \
 	    "Processing $${_file}" \
@@ -174,7 +175,7 @@ build-html-md-pandoc:
 build-html-rst-pandoc:
 
 	cd \
-	  "build"; \
+	  "$(BUILD_DIR)"; \
 	for _file in $(RST_FILES); do \
 	  _msg=( \
 	    "Processing $${_file}" \
@@ -203,17 +204,17 @@ build-gh-pages:
 	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" \
 	    --branch \
 	      "gh-pages" \
-	    "build" || \
+	    "$(BUILD_DIR)" || \
 	true; \
 	git \
 	  init \
-	    "build" \
+	    "$(BUILD_DIR)" \
 	    --initial-branch \
 	      "gh-pages" || \
 	true; \
 	git \
 	  -C \
-	    "build" \
+	    "$(BUILD_DIR)" \
 	  remote \
 	    add \
 	      "origin-$(_GITHUB_NS)" \
@@ -221,7 +222,7 @@ build-gh-pages:
 	true; \
 	git \
 	  -C \
-	    "build" \
+	    "$(BUILD_DIR)" \
 	  pull \
 	    "origin-$(_GITHUB_NS)" \
 	      "gh-pages" || \
@@ -229,7 +230,7 @@ build-gh-pages:
 	make \
 	  build-html; \
 	cd \
-	  build; \
+	  "$(BUILD_DIR)"; \
 	git \
 	  add \
 	    "COPYING" \
@@ -261,7 +262,7 @@ publish-gh-pages:
 	make \
 	  "build-gh-pages"; \
 	cd \
-	  "build"; \
+	  "$(BUILD_DIR)"; \
 	git \
 	  push \
 	    "origin-$(_GITHUB_NS)" \
