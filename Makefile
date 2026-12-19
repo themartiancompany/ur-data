@@ -84,9 +84,11 @@ build-html:
 	  $(MD_FILES) \
 	  $(RST_FILES) \
 	  *".html" \
-	  *".tags" \
-	  *".png" \
+	  *".ico" \
+	  *".icns" \
 	  *".jpg" \
+	  *".png" \
+	  *".tags" \
 	  *".xcf" \
 	  "build"; \
 	for _file in *"tags.html"; do \
@@ -196,8 +198,6 @@ build-html-rst-pandoc:
 
 build-gh-pages:
 
-	make \
-	  build-html
 	git \
 	  clone \
 	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" \
@@ -210,7 +210,7 @@ build-gh-pages:
 	    "build" \
 	    --initial-branch \
 	      "gh-pages" || \
-	true
+	true; \
 	git \
 	  -C \
 	    "build" \
@@ -226,15 +226,19 @@ build-gh-pages:
 	    "origin-$(_GITHUB_NS)" \
 	      "gh-pages" || \
 	true; \
+	make \
+	  build-html; \
 	cd \
 	  build; \
 	git \
 	  add \
 	    "COPYING" \
+	    *".html"; \
+	    *".ico" \
+	    *".icns" \
 	    *".jpg" \
 	    *".png" \
 	    *".xcf" \
-	    *".html"; \
 	git \
  	  commit \
 	    -a \
