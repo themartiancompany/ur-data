@@ -1,6 +1,6 @@
 # Ur logos
 
-A square logo.
+#### Square logo
 
 <div
    align="center">
@@ -13,12 +13,10 @@ A square logo.
   </a>
 </div>
 
-A landscape logo with centered text.
 
-- [Windows app's *Large Wide Tile at 400% scale*](
-    Wide310x150Logo.scale-400.png)
-  ([GIMP `.xcf` source file](
-    Wide310x150Logo.scale-400.xcf)
+#### Wide logo
+
+A landscape logo with centered text.
 
 <div
    align="center">
@@ -30,6 +28,15 @@ A landscape logo with centered text.
     />
   </a>
 </div>
+
+##### Platform specific formats
+
+- [Windows app's *Large Wide Tile at 400% scale*](
+    Wide310x150Logo.scale-400.png)
+  ([GIMP `.xcf` source file](
+    Wide310x150Logo.scale-400.xcf)
+
+#### Wide logo left-aligned
 
 A landscape logo with left aligned text.
 
@@ -44,7 +51,22 @@ A landscape logo with left aligned text.
   </a>
 </div>
 
+#### Lis
+
 The lis as it is.
+
+<div
+   align="center">
+  <a
+     href="ur-logo.png">
+  <img
+     src="ur-logo.png"
+     width="500"
+  />
+  </a>
+</div>
+
+##### Platform specific formats
 
 - [Browser-compatible `favicon.ico`](
     favicon.ico)
@@ -86,16 +108,7 @@ The lis as it is.
   ([GIMP `.xcf` source file](
      icon-512.xcf)
 
-<div
-   align="center">
-  <a
-     href="ur-logo.png">
-  <img
-     src="ur-logo.png"
-     width="500"
-  />
-  </a>
-</div>
+#### Star flower
 
 An artistic 8-bit version of the star flower,
 depicted as a flower.
@@ -110,6 +123,8 @@ depicted as a flower.
   />
   </a>
 </div>
+
+#### Star flower 8-bit
 
 An 8-bit version of the star flower,
 depicted as a flower, on a transparent
