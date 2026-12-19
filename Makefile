@@ -265,8 +265,7 @@ publish-gh-pages:
 	git \
 	  push \
 	    "origin-$(_GITHUB_NS)" \
-	    "gh-pages" \
-	    --force || \
+	    "gh-pages" || \
 	true
 
 uninstall: uninstall-man
