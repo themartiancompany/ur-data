@@ -29,7 +29,7 @@
 <div
    align="center">
   <a
-     href="ur-overlappin.png">
+     href="https://ur.humaninstrumentalityproject.org">
     <img
        src="ur-overlappin.png"
        width="500"
