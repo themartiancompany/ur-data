@@ -148,5 +148,5 @@ terms of the
 [GNU Affero General Public License version 3](
   COPYING).
 
-- [Static data repository homepage](
-    index.html)
+### [Static data repository homepage](
+      index.html)
