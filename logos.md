@@ -1,6 +1,6 @@
 # Ur logos
 
-#### Square logo
+### Square logo
 
 <div
    align="center">
@@ -13,8 +13,11 @@
   </a>
 </div>
 
+-  [GIMP `.xcf` source file](
+    ur.xcf)
 
-#### Wide logo
+
+### Wide logo
 
 A landscape logo with centered text.
 
@@ -29,14 +32,19 @@ A landscape logo with centered text.
   </a>
 </div>
 
-##### Platform specific formats
+-  [GIMP `.xcf` source file](
+    ur-overlappin.xcf)
+
+
+#### Platform specific formats
 
 - [Windows app's *Large Wide Tile at 400% scale*](
     Wide310x150Logo.scale-400.png)
   ([GIMP `.xcf` source file](
-    Wide310x150Logo.scale-400.xcf)
+    Wide310x150Logo.scale-400.xcf))
 
-#### Wide logo left-aligned
+
+### Wide logo left-aligned
 
 A landscape logo with left aligned text.
 
@@ -51,7 +59,17 @@ A landscape logo with left aligned text.
   </a>
 </div>
 
-#### Lis
+-  [GIMP `.xcf` source file](
+    ur-semi-overlappin.xcf)
+
+
+#### Platform specific formats
+
+- [`og:image` preferred size (1280x640)](
+    ur-semi-overlappin.png)
+
+
+### Lis
 
 The lis as it is.
 
@@ -66,47 +84,77 @@ The lis as it is.
   </a>
 </div>
 
-##### Platform specific formats
+-  [GIMP `.xcf` source file](
+     ur-logo.xcf)
+
+
+#### Platform specific formats
 
 - [Browser-compatible `favicon.ico`](
     favicon.ico)
   ([GIMP `.xcf` source file](
-     ur-favicon.xcf)
+     ur-favicon.xcf))
+
+
+- [Android / PWA manifest (192x192)](
+    icon-192.png)
+  ([GIMP `.xcf` source file](
+     icon-192.xcf))
+
+
+- [Android / PWA manifest (512x512)](
+    icon-512.png)
+  ([GIMP `.xcf` source file](
+     icon-512.xcf))
+
+
+- [iOS home screen icon](
+    apple-touch-icon.png)
+  ([GIMP `.xcf` source file](
+     apple-touch-icon.xcf))
+
+
+- [Mac `.icns` icon](
+    ur.icns)
+  ([GIMP `.xcf` source file](
+     ur-mac.xcf))
+
 
 - [Windows XP/NT `.ico` icon](
     ur-xp.ico)
   ([GIMP `.xcf` source file](
-     ur-xp.xcf)
+     ur-xp.xcf))
+
 
 - [Windows Vista `.ico` high-res icon](
     ur-vista.ico)
   ([GIMP `.xcf` source file](
-     ur-vista.xcf)
+     ur-vista.xcf))
+
+
+### Lis (background)
+
+The lis with its background.
+
+<div
+   align="center">
+  <a
+     href="ur-logo-bg.png">
+  <img
+     src="ur-logo-bg.png"
+     width="500"
+  />
+  </a>
+</div>
+
+
+#### Platform specific formats
 
 - [Windows apps' *Large Tile at 400% scale*](
     Square310x310Logo.scale-400.png)
   ([GIMP `.xcf` source file](
     Square310x310Logo.scale-400.xcf)
 
-- [Mac `.icns` icon](
-    ur.icns)
-  ([GIMP `.xcf` source file](
-     ur-mac.xcf)
-
-- [iOS home screen icon](
-    apple-touch-icon.png)
-  ([GIMP `.xcf` source file](
-     apple-touch-icon.xcf)
-
-- [Android / PWA manifest (192x192)](
-    icon-192.png)
-  ([GIMP `.xcf` source file](
-     icon-192.xcf)
-
-- [Android / PWA manifest (512x512)](
-    icon-512.png)
-  ([GIMP `.xcf` source file](
-     icon-512.xcf)
 
 #### Star flower
 
@@ -124,7 +172,11 @@ depicted as a flower.
   </a>
 </div>
 
-#### Star flower 8-bit
+-  [GIMP `.xcf` source file](
+     ur-8bit.xcf)
+
+
+#### Star flower 8-bit (transparent)
 
 An 8-bit version of the star flower,
 depicted as a flower, on a transparent
@@ -141,12 +193,16 @@ background.
   </a>
 </div>
 
+
 ### License
 
-Ur logos is developed by Pellegrino Prevete and released under the
+Ur logos are designed by Pellegrino Prevete and released under the
 terms of the
 [GNU Affero General Public License version 3](
   COPYING).
+
+### [Authors](
+      AUTHORS.rst)
 
 ### [Static data repository homepage](
       index.html)
